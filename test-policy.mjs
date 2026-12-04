@@ -57,6 +57,9 @@ for (const datasource of ["npm", "crate", "github-tags"]) {
     assert.equal(result.ignoreTests, false);
     assert.equal(result.internalChecksAsSuccess, false);
     assert.equal(result.separateMajorMinor, true);
+    assert.deepEqual(result.schedule, ["* 0-5 * * 0"]);
+    assert.equal(result.prConcurrentLimit, 1);
+    assert.equal(result.prHourlyLimit, 1);
     assert.equal(
       result.groupSlug,
       ["minor", "patch"].includes(type) ? "minor-patch" : undefined,

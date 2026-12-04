@@ -7,6 +7,9 @@
   "ignoreTests": false,
   "internalChecksAsSuccess": false,
   "separateMajorMinor": true,
+  "schedule": ["* 0-5 * * 0"],
+  "prConcurrentLimit": 1,
+  "prHourlyLimit": 1,
   "packageRules": [
     {
       "description": "Automerge dependency updates only through a PR with passing checks",
