@@ -7,6 +7,6 @@
     "test": "node test-policy.mjs"
   },
   "devDependencies": {
-    "renovate": "45.4.0"
+    "renovate": "45.6.4"
   }
 }
