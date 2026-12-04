@@ -13,6 +13,7 @@ The unpinned reference follows this repository's default branch. Changes take ef
 ## Defaults
 
 - Group minor and patch updates into one pull request per repository; keep major upgrades out of that group.
+- Create routine update branches on Sundays before 06:00 in Renovate's configured timezone, with at most one open routine PR and one new PR per hour. GitHub vulnerability-alert PRs bypass the schedule and limits when alerts are enabled.
 - Wait three days for npm releases, using strict internal-check filtering before creating update branches.
 - Automerge major, minor, patch, pin, digest, and lock-file-maintenance updates only through pull requests with passing checks. Renovate performs the merge; native platform automerge and ignoring tests are disabled. Missing checks are not treated as green.
 - Preserve Renovate's safe default rebase behavior. Existing repository schedules and PR limits can override the preset.
