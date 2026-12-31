@@ -7,6 +7,6 @@
     "test": "node test-policy.mjs"
   },
   "devDependencies": {
-    "renovate": "45.39.1"
+    "renovate": "45.57.0"
   }
 }
